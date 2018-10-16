@@ -1,0 +1,1 @@
+I had part 1 done in class. Maybe if I stop being an idiot I'll have part 2, but don't hold your breath. There's a lot of stupidity to overcome.
